@@ -184,14 +184,12 @@ De patiënt is bewust of is bewusteloos met werkende vitale functies. Nu moeten 
 >
 > | Leeftijd                 | Normale ademhalingen per minuut ==(IN RUST, NIET NA INSPANNING)== |
 > | ------------------------ | -------------------------------|
-> | Baby *(0 – 1 jaar)*        | `30-60/minuut`                  |
-> | Peuter *(1 – 3 jaar)*      | `24-40/minuut`                 |
-> | Kleuter *(3 – 6 jaar)*     | `22-34/minuut`                |
-> | Schoolkind *(6 – 12 jaar)* | `18-30/minuut`           |
-> | Puber - Volwassen *(12 jaar+)* | `12-20/minuut`  |
+> | Baby *(tot 30 dagen)*        | `30/minuut`                  |
+> | Kleuter *(5 jaar)*     | `20/minuut`                |
+> | Puber - Volwassen *(14 jaar+)* | `14/minuut`  |
 > 
 >**Saturatie**:
-> - `95% - 100%`: Normale gezonde waarde
+> - `94% - 99/100%`: Normale gezonde waarde
 > - `91% - 94%`: Lagere waarde dan normaal, probeer nog eens opnieuw te meten en/of op een andere plaats
 > - `90% of lager`: Hypoxemie - Tekort aan zuurstof *(met uitzondering van mensen met een gekende longaandoening, bv. COPD)*
 
@@ -232,12 +230,9 @@ De patiënt is bewust of is bewusteloos met werkende vitale functies. Nu moeten 
 >
 > | Leeftijd                        | Gezonde hartslagen per minuut ==(in rust)== |
 > | ------------------------------- | ------------------------------------------- |
-> | Pasgeboren baby *(0 - 1 maand)* | `100-180/minuut`                            |
-> | Baby *(1 maand - 1 jaar)*       | `100-160/minuut`                            |
-> | Peuter *(1 - 3 jaar)*           | `90-150/minuut`                             |
-> | Kleuter *(3 - 5 jaar)*          | `80-140/minuut`                             |
-> | Schoolkind *(5 - 12 jaar)*      | `70-120/minuut`                             |
-> | Puber - Volwassene *(12 jaar+)* | `60-100/minuut`                             |
+> | Baby *(1 maand - 1 jaar)*       | `130/minuut`                            |
+> | Schoolkind *(5 jaar)*      | `100/minuut`                             |
+> | Puber - Volwassene *(14 jaar+)* | `70/minuut`                             |
 >
 >**Bloeddruk:**
 >
