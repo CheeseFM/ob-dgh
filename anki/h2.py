@@ -115,6 +115,15 @@ cards=[
 # Briefing
 ("b","isbar","Waar staat ISBAR voor en wanneer gebruik je het?","Briefing bij een <b>interne</b> casus:"+ul("<b>I</b>dentify","<b>S</b>ituation","<b>B</b>ackground","<b>A</b>ssessment","<b>R</b>ecommendation"),"",T("briefing")),
 ("b","mistr","Waar staat MISTR voor en wanneer gebruik je het?","Briefing bij <b>trauma</b>:"+ul("<b>M</b>echanism of injury","<b>I</b>njuries","<b>S</b>ymptoms","<b>T</b>reatment","<b>R</b>esponse to treatment"),"",T("briefing")),
+# Inschakelen van MUG
+("b","mug_trauma","Bij welke <b>traumasituaties</b> vraag je volgens de staande orders <b>altijd</b> MUG/PIT?",ul("Pijnstilling bij <b>breuken, wonden en amputaties</b> <i>(O02)</i>","<b>Zwaar trauma</b> en <b>schedeltrauma</b> <i>(O25)</i>","<b>Amputatie, verplettering, verminking</b> <i>(O26)</i>","<b>Open breuk</b> <i>(O27)</i>"),"Ezelsbrug: alle trauma",T("mug")),
+("b","mug_circulatie","Bij welke <b>circulatie- en hartproblemen</b> vraag je volgens de staande orders <b>altijd</b> MUG/PIT?",ul("<b>Hypovolemische shock</b> bij volwassene <i>(O05)</i>","<b>Quincke-oedeem</b> en <b>anafylactische shock</b> <i>(O19)</i>","<b>Pijn op de borst</b> – acuut coronair syndroom <i>(O24)</i>","<b>Ritmestoornissen</b> <i>(O28)</i>","<b>CPR bij volwassene</b> <i>(O20/O22)</i>","<b>CPR bij kind</b> <i>(O21/O23)</i>"),"Ezelsbrug: alle C-problemen",T("mug")),
+("b","mug_omgeving","Bij welke <b>omgevingsfactoren</b> vraag je volgens de staande orders <b>altijd</b> MUG/PIT?",ul("<b>Elektrische schok</b> en <b>elektrocutie</b> <i>(O08)</i>","<b>Hypothermie</b> <i>(O12)</i>","<b>Verdrinking</b> <i>(O17)</i>"),"Ezelsbrug: elektriciteit, koude, water",T("mug")),
+("b","mug_overige","In welke <b>overige situaties</b> vraag je volgens de staande orders MUG/PIT?",ul("Pijnstilling bij <b>niet-traumatische urgenties</b> <i>(O03; bij milde pijn: eventueel)</i>","<b>Verminderde bewustzijnstoestand</b> <i>(O13; volgens WAPA)</i>","<b>Acute respiratoire insufficiëntie bij kind</b> <i>(O15)</i>","<b>Zwaar ongeval / collectieve noodsituatie</b> – MIP <i>(O18)</i>"),"",T("mug")),
+("c","mug_ezelsbrug","Altijd MUG/PIT: alle {{c1::trauma}} + alle {{c2::C-problemen}} + {{c3::elektriciteit, koude en water}} + {{c4::MIP}}, aangevuld met niet-traumatische pijn <i>(O03)</i>, verminderd bewustzijn <i>(O13)</i> en het kind met ademnood <i>(O15)</i>.","",T("mug")),
+("c","mug_o13","Verminderde bewustzijnstoestand <i>(O13)</i>: bij <b>A</b>anspreekbaar {{c1::overweeg}} je MUG/PIT; bij <b>P</b>ijn en <b>A</b>reactief vraag je {{c2::altijd}} MUG/PIT.","Areactief: ook luchtwegmanagement, overweeg voorbereiding intubatie.",T("mug")),
+("b","mug_o15","Vraag je bij acute respiratoire insufficiëntie altijd MUG/PIT?","<b>Bij een kind wel</b> <i>(O15)</i>; bij een volwassene <b>overweeg</b> je het <i>(O14)</i>.","",T("mug")),
+("c","mug_mip","Zwaar ongeval / collectieve noodsituatie – MIP <i>(O18)</i>: basisuitruk {{c1::3}} MUG, {{c2::5}} ambulances en een {{c3::SIM}}.","",T("mug")),
 ]
 media=sorted(glob.glob("h2media/*.png"))
 out,n=build(2,"De eerste minuten DGH","Eerste_minuten",cards,media,"../content/Source/Anki")

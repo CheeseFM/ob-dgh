@@ -18,7 +18,7 @@ python3 combine.py     # alle decks samen  → ../content/Source/Anki/DGH_Alle_h
 python3 webexport.py   # oefenpagina       → ../content/Source/Oefenen/kaartjes.json + media/
 ```
 
-Eén los deck opnieuw bouwen: `python3 h4.py`, `python3 so.py`, `python3 proc.py` of `python3 nato.py` → `../content/Source/Anki/DGH_<…>.apkg`.
+Eén los deck opnieuw bouwen: `python3 h4.py`, `python3 so.py`, `python3 proc.py` `python3 nato.py` of `python3 normaal.py` → `../content/Source/Anki/DGH_<…>.apkg`.
 
 ## Wat staat waar
 
@@ -28,6 +28,7 @@ Eén los deck opnieuw bouwen: `python3 h4.py`, `python3 so.py`, `python3 proc.py
 | `so.py` | Staande orders: leest `content/Wiki/Staande Orders/O*.md` + extra kaartjes in de dict `X` |
 | `proc.py` | Procedures: leest `content/Wiki/Procedures/P*.md` + kernstappen in de dict `K` |
 | `nato.py` | NATO-alfabet |
+| `normaal.py` | Normale waarden & grenzen (AF, HF, BD, SpO₂, glycemie, T°, GCS, REA, …); `table()` maakt tabelkaartjes |
 | `dgh_common.py` | Note types (DGH Basic / DGH Cloze), CSS, `build()` |
 | `mdparse.py` | Hulpfuncties om de Obsidian-markdown te lezen |
 | `combine.py` | Alles in één `.apkg` |

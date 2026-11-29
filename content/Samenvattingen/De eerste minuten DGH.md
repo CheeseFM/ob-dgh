@@ -109,7 +109,9 @@ De **rijstroken** worden van links, midden naar rechts genoemd *(zie bijlage)*, 
 De eerste beoordeling beperkt zich tot de minimale vitale parameters: is de patiënt bewust, hebben we een catastrofale bloeding, en een snelle ABC beoordeling.
 ### Bewustzijn
 Is de patiënt bewust: Checken door lichtjes met schouders te schudden en aan te spreken *("Meneer/Mevrouw kunt u mij horen? Wat is er gebeurd?)*
-- Indien wel: Verder met de eerste beoordeling en indien positief naar verdere beoordeling.
+- Indien wel: 
+	1. Vraag of slachtoffer mogelijk bewustzijn verloren heeft en hoe lang
+	2. Verder met de eerste beoordeling en indien positief naar verdere beoordeling.
 - Niet?: Verder met de beoordeling, terwijl bijvragen medisch middel & luchtwegenmanagement *(handelen volgens ==[[O13 Verminderde bewustzijnstoestand (somnolent - stuporeus - comateus)]]==)* 
 
 ### Catastrofale bloedingen
@@ -145,6 +147,7 @@ De patiënt is bewust of is bewusteloos met werkende vitale functies. Nu moeten 
 ### A. Airway *(= luchtweg)*
 1. **Blokrol** [[P34 Draaien van de patiënt - blokroltechniek (2 hulpverleners)]]
 2. Stabilisatie CWZ a.d.h.v. **MILS** [[P40 Manuele immobilisatie van het hoofd in neutrale positie (MILS)]] bij vermoeden van cervicaal wervelletselr
+	- Indien geen tekenen, ondervraag op dit punt nog eens voor het zekerste of slachtoffer mogelijk gevallen is van hoogte, of andere manieren van een CWZ trauma op te lopen.
 	- ==Je laat de patiënt niet los tot ze vitaal stabiel is en je a.d.h.v. *bv. headblocks, vacuummatras, rugplank, schep, ...* het slachtoffer volledig vast ligt met wervelzuil in één rechte lijn==
 3. Verwijderen v/d valhelm [[P42 Verwijderen van een integraal valhelm (2 hulpverleners)]]
 4. Mondholte en luchtweg vrijmaken
@@ -185,13 +188,12 @@ De patiënt is bewust of is bewusteloos met werkende vitale functies. Nu moeten 
 > | Leeftijd                 | Normale ademhalingen per minuut ==(IN RUST, NIET NA INSPANNING)== |
 > | ------------------------ | -------------------------------|
 > | Baby *(tot 30 dagen)*        | `30/minuut`                  |
-> | Kleuter *(5 jaar)*     | `20/minuut`                |
+> | Kind *(vanaf 5 jaar)*     | `20/minuut`                |
 > | Puber - Volwassen *(14 jaar+)* | `14/minuut`  |
 > 
 >**Saturatie**:
-> - `94% - 99/100%`: Normale gezonde waarde
-> - `91% - 94%`: Lagere waarde dan normaal, probeer nog eens opnieuw te meten en/of op een andere plaats
-> - `90% of lager`: Hypoxemie - Tekort aan zuurstof *(met uitzondering van mensen met een gekende longaandoening, bv. COPD)*
+> - `94% - 99%`: Normale gezonde waarde
+> - `< 94%`: ==Zuurstof geven== *(met uitzondering van mensen met een gekende longaandoening, bv. COPD)*
 
 ### C. Circulation *(= bloedsomloop)*
 1. Controle hartslag [[O28 Ritmestoornissen]] of [[O24 Pijn op de borst - acuut coronair syndroom]]
@@ -220,7 +222,7 @@ De patiënt is bewust of is bewusteloos met werkende vitale functies. Nu moeten 
 > - ==Never treat the monitor!==
 > - Shock is een circulatieprobleem die **cascadeert**: haarvaten -> vaten -> slagaders
 > - Capillaire refill meten waar het bedekt is *(koude = vasoconstrictie)*. > 2 sec = teken van shock als er geen andere reden is *(lage bloeddruk, koude omgeving, dronken)*
-> - Manuele bloeddruk: meet de tegendruk van het perifeer vaatstelsel. Nooit hoger dan 200 pompen *(30 boven de normale waarde, bv. 12/8 -> 150)*. Stethoscoop richting neus
+> - Manuele bloeddruk: meet de tegendruk van het perifeer vaatstelsel. Pomp op tot ==30 boven de normale waarde== *(bv. 12/8 -> 150)*. Stethoscoop richting neus
 > - Pols nooit met de duim meten -> met wijsvingers in het dipje van de pols duwen
 > - **Monitor** aanleggen via ABCDE: eerst saturatie, dan pols *(leads)*, dan bloeddruk. Connectors losmaken: plakker tegen elkaar duwen en draaien
 > - Monitor is betrouwbaarder voor bloeddruk dan de elektronische meter *(houdt rekening met polsslag, geen foute lezingen op een hobbelige baan)*
@@ -230,8 +232,8 @@ De patiënt is bewust of is bewusteloos met werkende vitale functies. Nu moeten 
 >
 > | Leeftijd                        | Gezonde hartslagen per minuut ==(in rust)== |
 > | ------------------------------- | ------------------------------------------- |
-> | Baby *(1 maand - 1 jaar)*       | `130/minuut`                            |
-> | Schoolkind *(5 jaar)*      | `100/minuut`                             |
+> | Baby *(tot 30 dagen)*           | `130/minuut`                            |
+> | Kind *(vanaf 5 jaar)*      | `100/minuut`                             |
 > | Puber - Volwassene *(14 jaar+)* | `70/minuut`                             |
 >
 >**Bloeddruk:**
@@ -382,6 +384,20 @@ Wanneer is spinale immbolisatie nodig? Volg het stappenplan:
 	- Bij een ongeïsoleerd penetrerend trauma *geïsoleerd wordt niet geïmmobiliseerd omdat dit directe spoedeisende hulp nodig heeft en dit enkel de tijd zou verlengen daartot - bv. schotwonde, messteek*
 	- Bij een ABCDE-kritieke situatie *(bv. stop ademhaling)* wordt er geopteerd om direct te reanimeren met standaard immobilisatie *(MILS, hoofd vasthouden)*
 
+
+## Inschakelen van MUG
+---
+> [!danger] Altijd MUG/PIT
+> Bij deze staande orders staat "vraag assistentie MUG/PIT" als vaste stap in de algemene maatregelen, zonder voorwaarde.
+>
+> | Groep | Orders |
+> |---|---|
+> | **Trauma** | O 02 pijnstilling bij breuken, wonden en amputaties · O 25 zwaar trauma en schedeltrauma · O 26 amputatie, verplettering, verminking · O 27 open breuk |
+> | **Circulatie / hart** | O 05 hypovolemische shock · O 19 Quincke-oedeem en anafylactische shock · O 24 pijn op de borst (ACS) · O 28 ritmestoornissen · O 20-22 CPR volwassene · O 21-23 CPR kind |
+> | **Omgeving** | O 08 elektrische schok en elektrocutie · O 12 hypothermie · O 17 verdrinking |
+> | **Overige** | O 03 pijnstilling niet-traumatisch (tabel: milde pijn = "eventueel") · O 13 verminderd bewustzijn (WAPA: A = overweeg, P/A = altijd) · O 15 respiratoire insufficiëntie bij **kind** · O 18 MIP (basisuitruk 3 MUG, 5 ambulances, SIM) |
+>
+> **Ezelsbrug:** alle trauma + alle C-problemen + elektriciteit/koude/water + MIP, aangevuld met O 03, O 13 en het kind met ademnood.
 
 ## Medische handelingen *(praktijk 03/10)*
 ---

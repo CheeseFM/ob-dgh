@@ -13,7 +13,7 @@ for n in range(1,13):
     src=open(f"h{n}.py").read().replace("from dgh_common import *","from dgh_common import *\nbuild=__CAP__")
     src=src.replace("print(out,n)","")
     exec(compile(src,f"h{n}.py","exec"),{"__CAP__":capture,"__name__":"x"})
-for extra in ["so.py","proc.py","nato.py"]:
+for extra in ["so.py","proc.py","nato.py","normaal.py"]:
     gl={"__name__":"x"}
     src=open(extra).read().replace("genanki.Package(deck).write_to_file","(lambda *a,**k:None)(deck) or (lambda p: None)")
     exec(compile(src,extra,"exec"),gl)
