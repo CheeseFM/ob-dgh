@@ -106,8 +106,8 @@ Het menselijke lichaam telt een aantal holten. Zo'n holte is gevuld met weefesel
 
 |       | Rechts                        | Links                               |
 | ----- | ----------------------------- | ----------------------------------- |
-| Boven | 1. Lever<br>2. Galblaas       | 3. Milt<br>4. Dikke darm<br>5. Maag |
-| Onder | 9. Dunne darm<br>10. Appendix | 6. Dunne darm                       |
+| Boven | 1. Lever<br>2. Galblaas       | 3. Maag<br>4. Milt<br>5. Dikke darm |
+| Onder | 8. Appendix<br>9. Dunne darm  | 6. Dunne darm                       |
 |       | 7. Blaas                      | 7. Blaas                            |
 #### 9 buikdelen voorstelling
 > https://www.shutterstock.com/image-vector/abdominal-quadrants-nine-clinical-regions-260nw-2665063843.jpg
