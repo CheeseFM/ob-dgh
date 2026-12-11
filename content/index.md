@@ -7,7 +7,7 @@ title: Thuispagina
 Welkom op mijn digitaal leersysteem voor de opleiding Hulpverlener-Ambulancier 2026.
 - Samenvattingen: per hoofdstuk, zie [[#Samenvattingen|hieronder]]
 - Lesnota's: [Google Drive](https://drive.google.com/file/d/10p908VUEzOjhFqvY_JtSmC2GTbsay-Yv/view?usp=drive_link)
-- Praktijk: [[Praktijkoefeningen|formulier met uit te voeren oefeningen]]
+- Praktijk: [[Praktijkoefeningen.pdf|Praktijkoefeningen PDF]]
 
 ## Samenvattingen
 <div class="callout-grid">
